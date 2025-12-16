@@ -1,0 +1,5 @@
+{
+  "name": "Gestor de Trámites Pro",
+  "description": "Sistema moderno de gestión de trámites con control de plazos tipo semáforo, asignación automática de tiempos, multi-tenancy para grupos de trabajo y análisis con IA.",
+  "requestFramePermissions": []
+}
